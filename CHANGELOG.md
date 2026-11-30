@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+
+- Launcher: the window shows only the game files and Play; Options, Graphics, Aircraft size and Key bindings are pages of the Game settings menu, each with Apply and Cancel.
+- Launcher: aspect, window size and full screen are on the Graphics page.
+
 ## 0.4.0
 
 - Torpedoes no longer always break on entering the water (#4).

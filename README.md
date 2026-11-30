@@ -44,8 +44,8 @@ not included.
    └── SDL3.dll and the other DLLs
    ```
 
-4. Run `Aces of the Pacific Enhanced.exe`, choose your options and press **Play**
-   (`aotp-enhanced.exe` also starts on its own with the defaults). If the launcher shows a warning, it says
+4. Run `Aces of the Pacific Enhanced.exe` and press **Play** (the options are in its **Game settings** menu;
+   `aotp-enhanced.exe` also starts on its own with the defaults). If the launcher shows a warning, it says
    what is wrong with the `Game` folder; clicking the warning sign opens the Internet Archive's page.
 
 * The folder must be writable (roster, preferences and films are saved in `Game`); not under Program Files.
